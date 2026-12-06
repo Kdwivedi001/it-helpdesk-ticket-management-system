@@ -1,4 +1,5 @@
 # IT Helpdesk & Ticket Management System
+[![CI](https://github.com/Kdwivedi001/it-helpdesk-ticket-management-system/actions/workflows/ci.yml/badge.svg)](https://github.com/Kdwivedi001/it-helpdesk-ticket-management-system/actions)
 
 A Java-based internal service desk for registering, assigning, prioritizing and tracking technical support requests. Employees have a private ticket workspace; administrators manage the shared queue, monitor ticket volumes and export Excel reports.
 
